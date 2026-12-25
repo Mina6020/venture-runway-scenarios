@@ -16,3 +16,13 @@ Compare the scenarios to identify the sensitivity of the result to the stated as
 
 ## Limitations
 No financing, seasonality or minimum cash buffer. This educational example is not investment advice.
+
+## Research interpretation
+
+**Working view.** A startup with the same opening cash can face very different financing timing as monthly burn changes.
+
+**Evidence and calculation.** Starting with 3m and 180k monthly burn, flat burn leaves 840k after 12 months; 3% monthly burn growth leaves about 445k.
+
+**Counterargument.** The model ignores financing, working-capital swings and minimum cash buffers.
+
+**Decision and monitoring.** Start a financing review well before cash exhaustion and monitor actual burn against the scenario path.
