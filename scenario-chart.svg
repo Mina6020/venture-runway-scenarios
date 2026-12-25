@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<title>Venture runway scenarios</title>
+<rect width="800" height="420" rx="14" fill="#F5F8FC"/>
+<g font-family="Arial,sans-serif">
+<text x="28" y="37" font-size="23" font-weight="700" fill="#172B4D">Venture runway scenarios</text>
+<text x="28" y="63" font-size="14" fill="#475569">Illustrative scenario · Cash after 12 months (thousands)</text>
+<path d="M 90 330.0 H 760" stroke="#D5DFEA"/><text x="80" y="334.0" text-anchor="end" font-size="12" fill="#475569">0.0</text>
+<path d="M 90 285.0 H 760" stroke="#D5DFEA"/><text x="80" y="289.0" text-anchor="end" font-size="12" fill="#475569">232.6</text>
+<path d="M 90 240.0 H 760" stroke="#D5DFEA"/><text x="80" y="244.0" text-anchor="end" font-size="12" fill="#475569">465.2</text>
+<path d="M 90 195.0 H 760" stroke="#D5DFEA"/><text x="80" y="199.0" text-anchor="end" font-size="12" fill="#475569">697.8</text>
+<path d="M 90 150.0 H 760" stroke="#D5DFEA"/><text x="80" y="154.0" text-anchor="end" font-size="12" fill="#475569">930.4</text>
+<path d="M 90 105.0 H 760" stroke="#D5DFEA"/><text x="80" y="109.0" text-anchor="end" font-size="12" fill="#475569">1163.1</text>
+<rect x="131.0" y="105.0" width="68" height="225.0" rx="4" fill="#087E8B"/><text x="165.0" y="357" text-anchor="middle" font-size="13" fill="#334155">-3% burn</text>
+<rect x="261.0" y="145.3" width="68" height="184.7" rx="4" fill="#087E8B"/><text x="295.0" y="357" text-anchor="middle" font-size="13" fill="#334155">-1% burn</text>
+<rect x="391.0" y="167.5" width="68" height="162.5" rx="4" fill="#087E8B"/><text x="425.0" y="357" text-anchor="middle" font-size="13" fill="#334155">Flat</text>
+<rect x="521.0" y="191.3" width="68" height="138.7" rx="4" fill="#087E8B"/><text x="555.0" y="357" text-anchor="middle" font-size="13" fill="#334155">+1% burn</text>
+<rect x="651.0" y="243.8" width="68" height="86.2" rx="4" fill="#087E8B"/><text x="685.0" y="357" text-anchor="middle" font-size="13" fill="#334155">+3% burn</text>
+<text x="28" y="399" font-size="12" fill="#64748B">Mina Li | Educational research · assumptions in README</text></g></svg>
